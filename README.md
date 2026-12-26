@@ -1,24 +1,28 @@
-<h1 align="center">Hi 👋, I'm Akash Sharma</h1>
-<h3 align="center">A passionate Data Science Student from India</h3>
+# Akash Sharma — GitHub Pages Portfolio
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sharmaakash-dev&label=Profile%20views&color=0e75b6&style=flat" alt="sharmaakash-dev" /> </p>
+A responsive, dark-themed personal portfolio for **Akash Sharma — AI & Data Science Enthusiast**. Built with plain HTML, CSS, and JavaScript; no build tools or dependencies are required.
 
-- 🔭 I’m currently enrolled in **B.Sc. Data Science**
+## Preview locally
 
-- 🌱 I’m currently learning **Python**
+Open `index.html` in a browser. An internet connection is used only for the Google Fonts stylesheet; the website itself does not require a backend.
 
-- 💬 Ask me about **Python, SQL, Data Science.**
+## Publish with GitHub Pages
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akash-sharma-5b0a59329" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akash-sharma-5b0a59329" height="30" width="40" /></a>
-</p>
+1. Sign in to GitHub as `Sharmaakash-dev`.
+2. Create a **public** repository named exactly `Sharmaakash-dev.github.io`.
+3. Upload **all files in this folder** (`index.html`, `styles.css`, `script.js`, and `Akash-Sharma-Resume.pdf`) to the repository root.
+4. Open the repository's **Settings → Pages**. Under build/deployment, select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+5. After GitHub Pages finishes deployment, the expected site address is `https://Sharmaakash-dev.github.io/`.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+The resume buttons use the relative file path `Akash-Sharma-Resume.pdf`; keep the PDF in the repository root alongside `index.html` so both buttons work.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sharmaakash-dev&show_icons=true&locale=en&layout=compact" alt="sharmaakash-dev" /></p>
+## Portfolio content
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sharmaakash-dev&show_icons=true&locale=en" alt="sharmaakash-dev" /></p>
+Education, skills, certifications, achievements, and project summaries have been populated from the resume supplied for this portfolio. Phone number and city have intentionally been left off the public-facing page. Review the content before publishing.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sharmaakash-dev&" alt="sharmaakash-dev" /></p>
+## Projects linked
+
+- [AI Chatbot Prototype](https://github.com/Sharmaakash-dev/AI_Powered_Chatbot)
+- [MCQ Creator App](https://github.com/Sharmaakash-dev/MCQ-Creater-App)
+- [AI-Powered Search Engine](https://github.com/Sharmaakash-dev/Search-Engine)
+- [Face Shape Classifier](https://github.com/Sharmaakash-dev/Face-Shape-Classifier)
