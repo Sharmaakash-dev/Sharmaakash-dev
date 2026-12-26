@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./a_wide_polished_3d_digital_illustration_of_an_ai.png"
+       width="100%">
+</p>
 # 👋 Hey, I'm Akash Sharma!
 
 <h3 align="center">AI & Data Science Enthusiast | Python Developer | Exploring Generative AI</h3>
