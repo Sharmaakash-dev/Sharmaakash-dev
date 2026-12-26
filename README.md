@@ -20,23 +20,23 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm a **Data Science undergraduate at AAFT**, passionate about Artificial Intelligence, Machine Learning, and Generative AI.
 
 I enjoy experimenting with new technologies, developing practical applications, and transforming ideas into useful solutions.
 
-- 🎓 Pursuing BSc in Data Science | Expected Graduation: 2027
-- 🤖 Interested in Artificial Intelligence, Machine Learning & GenAI.
-- 💻 Working with Python, SQL, and AI-powered applications.
-- 🧠 Exploring LangChain, Hugging Face, and NLP.
-- 📊 Interested in Data Analytics and visualization.
-- 🌱 Always learning, building, and improving.
-- 🎯 Goal: Build impactful technology-driven solutions.
+-  Pursuing BSc in Data Science | Expected Graduation: 2027
+-  Interested in Artificial Intelligence, Machine Learning & GenAI.
+-  Working with Python, SQL, and AI-powered applications.
+-  Exploring LangChain, Hugging Face, and NLP.
+-  Interested in Data Analytics and visualization.
+-  Always learning, building, and improving.
+-  Goal: Build impactful technology-driven solutions.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 ### Programming Languages
 <p>
@@ -87,7 +87,7 @@ A computer vision project using MediaPipe, OpenCV, Haar Cascade, and facial meas
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sharmaakash-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
@@ -97,15 +97,6 @@ A computer vision project using MediaPipe, OpenCV, Haar Cascade, and facial meas
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Sharmaakash-dev&theme=tokyonight&hide_border=true" />
 </p>
-
----
-
-## 🏆 Certifications
-
-- HTML & CSS Bootcamp – Let's Upgrade
-- Java Bootcamp – Let's Upgrade
-- Figma Bootcamp – Let's Upgrade
-
 ---
 
 ## 🤝 Let's Connect!
