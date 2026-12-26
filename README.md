@@ -22,11 +22,11 @@
 
 ##  About Me
 
-I'm a **Data Science undergraduate at AAFT**, passionate about Artificial Intelligence, Machine Learning, and Generative AI.
+I'm a **Data Science Enthusiast**, passionate about Artificial Intelligence, Machine Learning, and Generative AI.
 
 I enjoy experimenting with new technologies, developing practical applications, and transforming ideas into useful solutions.
 
--  Pursuing BSc in Data Science | Expected Graduation: 2027
+
 -  Interested in Artificial Intelligence, Machine Learning & GenAI.
 -  Working with Python, SQL, and AI-powered applications.
 -  Exploring LangChain, Hugging Face, and NLP.
