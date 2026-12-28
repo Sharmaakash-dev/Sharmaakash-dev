@@ -37,7 +37,7 @@ A machine learning application that classifies resumes into relevant job categor
 - Scikit-learn, NLTK, Pandas, Streamlit, and Plotly
 - The notebook reports **98.96% test accuracy** for Logistic Regression and KNN.
 
-🔗 [View Repository](https://github.com/Sharmaakash-dev/AI-Powered-Resume-Classifier)
+🔗 [View Repository](https://github.com/Sharmaakash-dev/AI_Powered-Resume_Classifier-)
 
 ### 3. Multi-Lingual Translator
 
