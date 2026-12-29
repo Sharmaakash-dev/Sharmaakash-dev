@@ -252,7 +252,7 @@ A machine learning application that processes resume text and predicts suitable 
 
 **Reported KPI:** 98.96% test accuracy for Logistic Regression and KNN.
 
-<a href="https://github.com/Sharmaakash-dev/AI-Powered-Resume-Classifier">
+<a href="https://github.com/Sharmaakash-dev/AI_Powered-Resume_Classifier-">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
