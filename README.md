@@ -5,8 +5,6 @@
 ```html
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,25:0B1026,55:111827,80:083344,100:06B6D4&height=260&section=header&text=AKASH%20SHARMA&fontSize=54&fontColor=F8FAFC&fontAlignY=35&desc=DATA%20SCIENCE%20%2F%2F%20AI%20ENGINEERING%20%2F%2F%20DATA%20ANALYTICS&descAlignY=58&descSize=14&animation=fadeIn" width="100%" alt="Akash Sharma - AI and Data Science"/>
-
 <img src="https://img.shields.io/badge/01-EXPLORE%20DATA-06B6D4?style=for-the-badge&labelColor=030712" />
 <img src="https://img.shields.io/badge/02-BUILD%20AI-22D3EE?style=for-the-badge&labelColor=030712" />
 <img src="https://img.shields.io/badge/03-DELIVER%20INSIGHTS-64748B?style=for-the-badge&labelColor=030712" />
@@ -431,18 +429,3 @@ My approach is to understand the problem, prepare and analyse the data, build an
 </a>
 
 **END OF TRANSMISSION // LET'S BUILD WHAT'S NEXT**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,45:083344,75:0B1026,100:030712&height=140&section=footer" width="100%" alt="Footer banner"/>
-
-</div>
-```
-
-## 📫 Connect With Me
-
-- **Email:** [akasharma.developer@gmail.com](mailto:akasharma.developer@gmail.com)
-- **LinkedIn:** [Akash Sharma](https://www.linkedin.com/in/akash-sharma-5b0a59329)
-- **GitHub:** [Sharmaakash-dev](https://github.com/Sharmaakash-dev)
-
----
-
-*Always learning, experimenting, and building with data and AI.* 🚀
