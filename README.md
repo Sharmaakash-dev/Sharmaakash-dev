@@ -2,7 +2,6 @@
   <img src="./a_wide_polished_3d_digital_illustration_of_an_ai.png"
        width="100%">
 </p>
-```html
 <div align="center">
 
 <img src="https://img.shields.io/badge/01-EXPLORE%20DATA-06B6D4?style=for-the-badge&labelColor=030712" />
@@ -66,7 +65,7 @@ I explore data, experiment with machine learning, and develop practical AI-power
 
 ---
 
-## 01 / PERFORMANCE DASHBOARD — KEY KPIs
+## PERFORMANCE DASHBOARD — KEY KPIs
 
 <div align="center">
 
@@ -92,7 +91,7 @@ I explore data, experiment with machine learning, and develop practical AI-power
 
 ---
 
-## 02 / TECH STACK — SYSTEM CAPABILITIES
+## TECH STACK — SYSTEM CAPABILITIES
 
 <div align="center">
 
@@ -100,7 +99,7 @@ I explore data, experiment with machine learning, and develop practical AI-power
 <tr>
 <td align="center" width="50%" valign="top">
 
-### 01 — PROGRAMMING & DEVELOPMENT
+### PROGRAMMING & DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode&theme=dark&perline=5" />
 
@@ -111,7 +110,7 @@ Python · SQL · Java fundamentals · Git · GitHub · VS Code
 </td>
 <td align="center" width="50%" valign="top">
 
-### 02 — DATA ANALYTICS & BI
+### DATA ANALYTICS & BI
 
 <img src="https://img.shields.io/badge/EDA-Exploratory%20Data%20Analysis-06B6D4?style=flat-square" />
 <img src="https://img.shields.io/badge/ETL-Data%20Pipelines-22D3EE?style=flat-square" />
@@ -126,7 +125,7 @@ Exploratory Data Analysis · ETL · Data Cleaning · Data Transformation · Data
 <tr>
 <td align="center" valign="top">
 
-### 03 — MACHINE LEARNING & DEEP LEARNING
+### MACHINE LEARNING & DEEP LEARNING
 
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark&perline=4" />
 
@@ -139,7 +138,7 @@ Regression · Classification · Model Training · Model Evaluation · Feature Ex
 </td>
 <td align="center" valign="top">
 
-### 04 — NLP / GENERATIVE AI
+### NLP / GENERATIVE AI
 
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
@@ -151,7 +150,7 @@ Natural Language Processing · Large Language Models · Generative AI Fundamenta
 <tr>
 <td align="center" valign="top">
 
-### 05 — COMPUTER VISION
+### COMPUTER VISION
 
 <img src="https://img.shields.io/badge/Computer%20Vision-Image%20Understanding-06B6D4?style=flat-square" />
 <img src="https://img.shields.io/badge/Image%20Classification-22D3EE?style=flat-square" />
@@ -161,7 +160,7 @@ Image Classification · Image-Based Prediction · Visual Data Processing · Face
 </td>
 <td align="center" valign="top">
 
-### 06 — PYTHON LIBRARIES & FRAMEWORKS
+### PYTHON LIBRARIES & FRAMEWORKS
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
@@ -177,7 +176,7 @@ NumPy · Pandas · Matplotlib · Plotly · Scikit-learn · NLTK · TensorFlow ·
 <tr>
 <td align="center" valign="top">
 
-### 07 — DATABASE MANAGEMENT
+### DATABASE MANAGEMENT
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark&perline=4" />
 
@@ -190,7 +189,7 @@ SQL Queries · Database Operations · Data Storage · Data Retrieval · Structur
 </td>
 <td align="center" valign="top">
 
-### 08 — TOOLS & ENVIRONMENTS
+### TOOLS & ENVIRONMENTS
 
 <img src="https://skillicons.dev/icons?i=anaconda,python,jupyter,googlecolab,git,github&theme=dark&perline=4" />
 
@@ -204,7 +203,7 @@ Anaconda · Jupyter Notebook · Google Colab · VS Code · Git · GitHub · Micr
 
 ---
 
-## 03 / PRODUCT LAB — PROJECTS & BUILDS
+## PRODUCT LAB — PROJECTS & BUILDS
 
 <div align="center">
 
@@ -216,7 +215,7 @@ Anaconda · Jupyter Notebook · Google Colab · VS Code · Git · GitHub · Micr
 <tr>
 <td width="50%" valign="top">
 
-### ◈ 01 — Marketing-Pilot
+### ◈ Marketing-Pilot
 
 **AI-Powered Digital Marketing Project Manager**
 
@@ -237,7 +236,7 @@ An AI-powered project management solution designed to support digital marketing 
 </td>
 <td width="50%" valign="top">
 
-### ◈ 02 — AI-Powered Resume Classifier
+### ◈ AI-Powered Resume Classifier
 
 **Machine Learning / Text Classification**
 
@@ -262,7 +261,7 @@ A machine learning application that processes resume text and predicts suitable 
 <tr>
 <td width="50%" valign="top">
 
-### ◈ 03 — Multi-Lingual Translator
+### ◈ Multi-Lingual Translator
 
 **Deep Learning / Natural Language Processing**
 
@@ -284,7 +283,7 @@ A sequence-to-sequence translation project using recurrent neural networks and a
 </td>
 <td width="50%" valign="top">
 
-### ◈ 04 — Face Shape Classifier
+### ◈ Face Shape Classifier
 
 **Computer Vision / Image Classification**
 
@@ -307,7 +306,7 @@ An image-based classification project focused on identifying and categorizing fa
 <tr>
 <td width="50%" valign="top">
 
-### ◈ 05 — AI-Powered Chatbot
+### ◈ AI-Powered Chatbot
 
 **Artificial Intelligence / Conversational AI**
 
@@ -328,7 +327,7 @@ An AI chatbot project exploring conversational interfaces and intelligent respon
 </td>
 <td width="50%" valign="top">
 
-### ◈ 06 — MCQ Creator App
+### ◈ MCQ Creator App
 
 **AI / Educational Content Generation**
 
@@ -351,7 +350,7 @@ An application focused on simplifying the creation of multiple-choice questions 
 <tr>
 <td width="50%" valign="top">
 
-### ◈ 07 — Search Engine
+### ◈ Search Engine
 
 **Search / Information Retrieval**
 
@@ -390,7 +389,7 @@ My approach is to understand the problem, prepare and analyse the data, build an
 
 ---
 
-## 04 / GITHUB TELEMETRY — LIVE PERFORMANCE
+## GITHUB TELEMETRY — LIVE PERFORMANCE
 
 <div align="center">
 
@@ -410,7 +409,7 @@ My approach is to understand the problem, prepare and analyse the data, build an
 
 ---
 
-## 05 / CONNECT WITH ME
+## CONNECT WITH ME
 
 <div align="center">
 
