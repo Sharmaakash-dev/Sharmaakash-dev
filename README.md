@@ -403,10 +403,6 @@ My approach is to understand the problem, prepare and analyse the data, build an
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sharmaakash-dev&bg_color=030712&color=CBD5E1&line=06B6D4&point=F8FAFC&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-
-</div>
-
 ---
 
 ## CONNECT WITH ME
